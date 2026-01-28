@@ -9,7 +9,7 @@ Because scrolling through Discogs web interface to find that one pressing from 1
 - **Collection Stats** - See your collection broken down by artist, label, genre, decade, format
 - **Search** - Find releases by artist or title
 - **Duplicate Finder** - Spot different pressings of the same album
-- **Wantlist** - (coming soon) Track what you're hunting for
+- **Wantlist** - Track what you're hunting for, add and remove want list items
 
 Built for people with too many records and not enough shelf space.
 
